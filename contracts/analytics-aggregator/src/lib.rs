@@ -1,4 +1,4 @@
-//! PulsarTrack - Analytics Aggregator (Soroban)
+//! contistell-pulsartrack - Analytics Aggregator (Soroban)
 //! On-chain analytics aggregation for ad campaigns on Stellar.
 
 #![no_std]

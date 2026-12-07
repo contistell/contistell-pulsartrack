@@ -1,7 +1,7 @@
 {
   "name": "pulsartrack-backend",
   "version": "0.1.0",
-  "description": "PulsarTrack backend API server with Stellar Horizon integration",
+  "description": "contistell-pulsartrack backend API server with Stellar Horizon integration",
   "main": "dist/index.js",
   "scripts": {
     "dev": "node --watch -r ts-node/register src/index.ts",
@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@prisma/client": "^5.22.0",
-    "@pulsartrack/sentry-scrubber": "file:../packages/sentry-scrubber",
+    "@contistell-pulsartrack/sentry-scrubber": "file:../packages/sentry-scrubber",
     "@sentry/node": "^10.72.0",
     "@stellar/stellar-sdk": "^17.2.1",
     "cors": "^2.8.6",

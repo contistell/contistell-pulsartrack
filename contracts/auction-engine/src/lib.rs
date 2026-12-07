@@ -1,4 +1,4 @@
-//! PulsarTrack - Auction Engine (Soroban)
+//! contistell-pulsartrack - Auction Engine (Soroban)
 //! Real-time bidding (RTB) auction system for ad impressions on Stellar.
 //!
 //! Events:

@@ -1,4 +1,4 @@
-//! PulsarTrack - Audience Segments (Soroban)
+//! contistell-pulsartrack - Audience Segments (Soroban)
 //! Privacy-preserving audience segmentation and targeting on Stellar.
 
 #![no_std]

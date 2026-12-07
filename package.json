@@ -2,14 +2,14 @@
   "name": "pulsartrack-monorepo",
   "version": "0.1.0",
   "private": true,
-  "description": "PulsarTrack monorepo with backend, frontend, and shared packages",
+  "description": "contistell-pulsartrack monorepo with backend, frontend, and shared packages",
   "workspaces": [
     "packages/*",
     "backend",
     "frontend"
   ],
   "scripts": {
-    "build:shared": "npm run build --workspace=@pulsartrack/sentry-scrubber",
+    "build:shared": "npm run build --workspace=@contistell-pulsartrack/sentry-scrubber",
     "build": "npm run build:shared && npm run build --workspaces --if-present",
     "test": "npm run test --workspaces --if-present",
     "typecheck": "npm run typecheck --workspaces --if-present"

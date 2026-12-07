@@ -104,10 +104,10 @@ describe("Sentry Scrubber - String Scrubbing", () => {
 
   it("should scrub sensitive query parameters in URLs", () => {
     const url =
-      "https://api.pulsartrack.com/v1/data?token=secret123&key=abc456&public=true";
+      "https://api.contistell-pulsartrack.com/v1/data?token=secret123&key=abc456&public=true";
     const result = scrubString(url);
     expect(result).toBe(
-      "https://api.pulsartrack.com/v1/data?token=[Filtered]&key=[Filtered]&public=true"
+      "https://api.contistell-pulsartrack.com/v1/data?token=[Filtered]&key=[Filtered]&public=true"
     );
   });
 
@@ -132,7 +132,7 @@ describe("Sentry Scrubber - Event Scrubbing", () => {
         ],
       },
       request: {
-        url: "https://api.pulsartrack.com/pay?token=secretTokenValue&amount=10",
+        url: "https://api.contistell-pulsartrack.com/pay?token=secretTokenValue&amount=10",
       },
       breadcrumbs: [
         {
@@ -161,7 +161,7 @@ describe("Sentry Scrubber - Event Scrubbing", () => {
 
     // Verify URL query params are scrubbed
     expect(scrubbed.request.url).toBe(
-      "https://api.pulsartrack.com/pay?token=[Filtered]&amount=10"
+      "https://api.contistell-pulsartrack.com/pay?token=[Filtered]&amount=10"
     );
 
     // Verify Bearer token is scrubbed

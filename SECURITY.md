@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-PulsarTrack is currently in active pre-1.0 development (`v0.1.0`). We support and provide security updates for the current active development target (`main` branch / latest `0.x` release):
+contistell-pulsartrack is currently in active pre-1.0 development (`v0.1.0`). We support and provide security updates for the current active development target (`main` branch / latest `0.x` release):
 
 | Component | Supported Versions |
 |-----------|--------------------|
@@ -17,7 +17,7 @@ Older versions or stale development branches are not supported with backported s
 
 **Please do NOT report security vulnerabilities through public GitHub issues.**
 
-If you believe you have found a security vulnerability in PulsarTrack, please report it to us privately to ensure it can be addressed before being publicly disclosed. 
+If you believe you have found a security vulnerability in contistell-pulsartrack, please report it to us privately to ensure it can be addressed before being publicly disclosed. 
 
 Please send an email to: **security@drips.network** (or open a confidential security advisory on GitHub).
 
@@ -38,8 +38,8 @@ We take all security reports seriously and commit to the following timelines:
 
 ### In Scope
 The following components are fully in scope for security reports:
-- **Soroban Smart Contracts:** Any contract deployed under the PulsarTrack project (e.g., publisher-reputation, subscription-manager, campaign-orchestrator).
-- **Backend API:** All backend services and endpoints maintained by PulsarTrack.
+- **Soroban Smart Contracts:** Any contract deployed under the contistell-pulsartrack project (e.g., publisher-reputation, subscription-manager, campaign-orchestrator).
+- **Backend API:** All backend services and endpoints maintained by contistell-pulsartrack.
 - **Frontend App:** Client-side validation, wallet interactions, and general web vulnerabilities (XSS, CSRF, etc.) within the main web application.
 
 ### Out of Scope

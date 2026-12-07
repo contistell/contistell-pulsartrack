@@ -1,4 +1,4 @@
-//! PulsarTrack - Budget Optimizer (Soroban)
+//! contistell-pulsartrack - Budget Optimizer (Soroban)
 //! Automated campaign budget optimization and allocation on Stellar.
 
 #![no_std]

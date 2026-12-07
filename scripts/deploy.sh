@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# PulsarTrack - Stellar Deployment Script
+# contistell-pulsartrack - Stellar Deployment Script
 # Deploys Soroban contracts with idempotency and flags
 
 NETWORK="${STELLAR_NETWORK:-testnet}"
@@ -38,7 +38,7 @@ while [[ $# -gt 0 ]]; do
 done
 
 echo "=============================================="
-echo "  PulsarTrack - Soroban Contract Deployment"
+echo "  contistell-pulsartrack - Soroban Contract Deployment"
 echo "  Network: $NETWORK"
 echo "  Identity: $IDENTITY"
 echo "  Force: $FORCE"

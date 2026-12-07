@@ -2,7 +2,7 @@
 
 ## Overview
 
-This guide explains the Docker configuration for PulsarTrack, providing a reproducible local development environment that eliminates manual dependency installation.
+This guide explains the Docker configuration for contistell-pulsartrack, providing a reproducible local development environment that eliminates manual dependency installation.
 
 ## What's Included
 
@@ -26,8 +26,8 @@ Only Docker is required:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/pulsartrack.git
-cd pulsartrack
+git clone https://github.com/yourusername/contistell-pulsartrack.git
+cd contistell-pulsartrack
 
 # Copy environment file (optional - has sensible defaults)
 cp .env.example .env
@@ -43,7 +43,7 @@ The first run will take a few minutes to build images. Subsequent starts are muc
 - **Frontend**: http://localhost:3000
 - **Backend API**: http://localhost:3001
 - **Backend Health**: http://localhost:3001/health
-- **PostgreSQL**: localhost:5432 (user: pulsartrack, password: pulsartrack_dev_password)
+- **PostgreSQL**: localhost:5432 (user: contistell-pulsartrack, password: pulsartrack_dev_password)
 - **Redis**: localhost:6379
 
 ## Docker Architecture
@@ -130,7 +130,7 @@ Depends on: db, redis
 ```yaml
 Image: postgres:16-alpine
 Port: 5432
-Credentials: pulsartrack / pulsartrack_dev_password
+Credentials: contistell-pulsartrack / pulsartrack_dev_password
 ```
 
 **Features:**
@@ -223,7 +223,7 @@ docker-compose exec backend sh
 docker-compose exec frontend npm run lint
 
 # Access PostgreSQL
-docker-compose exec db psql -U pulsartrack -d pulsartrack
+docker-compose exec db psql -U contistell-pulsartrack -d contistell-pulsartrack
 
 # Access Redis CLI
 docker-compose exec redis redis-cli
@@ -357,10 +357,10 @@ redis_data: Redis AOF and RDB files
 
 ```bash
 # Backup PostgreSQL
-docker-compose exec db pg_dump -U pulsartrack pulsartrack > backup.sql
+docker-compose exec db pg_dump -U contistell-pulsartrack contistell-pulsartrack > backup.sql
 
 # Restore PostgreSQL
-docker-compose exec -T db psql -U pulsartrack pulsartrack < backup.sql
+docker-compose exec -T db psql -U contistell-pulsartrack contistell-pulsartrack < backup.sql
 
 # Backup Redis
 docker-compose exec redis redis-cli SAVE

@@ -1,7 +1,7 @@
 {
-  "name": "@pulsartrack/sentry-scrubber",
+  "name": "@contistell-pulsartrack/sentry-scrubber",
   "version": "1.0.0",
-  "description": "Shared Sentry event scrubber for PulsarTrack frontend and backend",
+  "description": "Shared Sentry event scrubber for contistell-pulsartrack frontend and backend",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {

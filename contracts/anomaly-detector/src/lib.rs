@@ -1,4 +1,4 @@
-//! PulsarTrack - Anomaly Detector (Soroban)
+//! contistell-pulsartrack - Anomaly Detector (Soroban)
 //! On-chain anomaly detection for ad campaign traffic on Stellar.
 
 #![no_std]

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# PulsarTrack - Full Network Setup Wrapper
+# contistell-pulsartrack - Full Network Setup Wrapper
 # Runs both deploy.sh and initialize.sh
 
 NETWORK="${STELLAR_NETWORK:-testnet}"
@@ -36,7 +36,7 @@ done
 
 SCRIPT_DIR="$(dirname "$0")"
 
-echo ">>> Starting PulsarTrack Setup on $NETWORK <<<"
+echo ">>> Starting contistell-pulsartrack Setup on $NETWORK <<<"
 
 # 1. Deploy
 DEPLOY_CMD=("$SCRIPT_DIR/deploy.sh" --network "$NETWORK" --identity "$IDENTITY")

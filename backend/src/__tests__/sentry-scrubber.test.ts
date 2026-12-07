@@ -8,7 +8,7 @@
 import { describe, it, expect } from "vitest";
 
 describe("Backend Sentry Scrubber", () => {
-  it("should use shared scrubber from @pulsartrack/sentry-scrubber package", async () => {
+  it("should use shared scrubber from @contistell-pulsartrack/sentry-scrubber package", async () => {
     // The actual tests are in packages/sentry-scrubber/src/index.test.ts
     // This file exists to document that backend uses the shared implementation
     // Run tests with: npm test packages/sentry-scrubber

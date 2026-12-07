@@ -18,7 +18,7 @@ services:
     volumes:
       - postgres_data_dev:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U pulsartrack"]
+      test: ["CMD-SHELL", "pg_isready -U contistell-pulsartrack"]
       interval: 10s
       timeout: 5s
       retries: 5

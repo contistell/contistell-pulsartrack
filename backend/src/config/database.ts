@@ -13,7 +13,7 @@ if (!password) {
 const pool = new Pool({
   host: process.env.DB_HOST || "localhost",
   port: parseInt(process.env.DB_PORT || "5432"),
-  database: process.env.DB_NAME || "pulsartrack",
+  database: process.env.DB_NAME || "contistell-pulsartrack",
   user: process.env.DB_USER || "postgres",
   password: password || "",
   max: 20,

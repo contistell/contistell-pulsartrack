@@ -1,6 +1,6 @@
 # Frontend Dockerfile - Multi-stage build for Next.js
 # Build from the repository root: docker build -f frontend/Dockerfile .
-# Stage 0: Build the shared @pulsartrack/sentry-scrubber package.
+# Stage 0: Build the shared @contistell-pulsartrack/sentry-scrubber package.
 # backend/package.json and frontend/package.json reference it as
 # "file:../packages/sentry-scrubber". The build context is the repository root
 # (see docker-compose.yml), and WORKDIR /app makes "../packages" resolve to
@@ -16,7 +16,7 @@ RUN npm install --no-audit --no-fund --no-package-lock \
 FROM node:22-alpine AS deps
 WORKDIR /app
 
-# Shared package that node_modules/@pulsartrack/sentry-scrubber links to
+# Shared package that node_modules/@contistell-pulsartrack/sentry-scrubber links to
 COPY --from=scrubber /packages/sentry-scrubber /packages/sentry-scrubber
 
 # Install dependencies based on the preferred package manager

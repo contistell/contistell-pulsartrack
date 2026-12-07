@@ -1,4 +1,4 @@
-# CODEOWNERS for PulsarTrack repository
+# CODEOWNERS for contistell-pulsartrack repository
 
 # Smart contracts holding funds
 /contracts/ @devzubby

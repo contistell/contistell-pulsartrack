@@ -1,4 +1,4 @@
-//! PulsarTrack - Access Control (Soroban)
+//! contistell-pulsartrack - Access Control (Soroban)
 //! Role-based access control with hierarchical role revocation on Stellar.
 //!
 //! Events:

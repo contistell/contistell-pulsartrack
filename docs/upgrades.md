@@ -2,7 +2,7 @@
 
 ## Decision: Upgradeable via Admin-Gated Entrypoint
 
-The PulsarTrack fund-custody contracts (escrow-vault, treasury-manager, liquidity-pool, payment-processor) are **upgradeable** via an admin-gated `upgrade(new_wasm_hash)` entrypoint, routed through the existing timelock-executor and multisig-treasury infrastructure.
+The contistell-pulsartrack fund-custody contracts (escrow-vault, treasury-manager, liquidity-pool, payment-processor) are **upgradeable** via an admin-gated `upgrade(new_wasm_hash)` entrypoint, routed through the existing timelock-executor and multisig-treasury infrastructure.
 
 ### Rationale
 

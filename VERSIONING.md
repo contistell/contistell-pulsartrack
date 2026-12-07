@@ -1,12 +1,12 @@
-# Monorepo Versioning Policy — PulsarTrack
+# Monorepo Versioning Policy — contistell-pulsartrack
 
-This document describes the versioning strategy and release policies for PulsarTrack.
+This document describes the versioning strategy and release policies for contistell-pulsartrack.
 
 ---
 
 ## 1. Versioning Model: Synchronized Semantic Versioning
 
-PulsarTrack uses **Synchronized Semantic Versioning (SemVer 2.0.0)** across all components of the monorepo:
+contistell-pulsartrack uses **Synchronized Semantic Versioning (SemVer 2.0.0)** across all components of the monorepo:
 
 - **Frontend**: `frontend/package.json`
 - **Backend**: `backend/package.json`

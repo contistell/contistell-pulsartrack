@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# PulsarTrack - Setup Stellar CLI identity for deployment
+# contistell-pulsartrack - Setup Stellar CLI identity for deployment
 
 IDENTITY="${STELLAR_IDENTITY:-pulsartrack-deployer}"
 NETWORK="${STELLAR_NETWORK:-testnet}"
 
 echo "=============================================="
-echo "  PulsarTrack - Identity Setup"
+echo "  contistell-pulsartrack - Identity Setup"
 echo "=============================================="
 
 # Check stellar CLI is available

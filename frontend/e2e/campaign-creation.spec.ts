@@ -12,7 +12,7 @@ const SOROBAN_RPC_HOST = 'soroban-testnet.stellar.org';
  * Exercises the real advertiser flow end-to-end: connect a (mocked)
  * Freighter wallet, fill out the campaign creation form, and submit it.
  *
- * PulsarTrack's contracts aren't deployed anywhere reachable from CI (see
+ * contistell-pulsartrack's contracts aren't deployed anywhere reachable from CI (see
  * the E2E job's NEXT_PUBLIC_CONTRACT_* placeholders), so a real on-chain
  * flow isn't possible here. Instead, the two things an installed wallet
  * extension and a live network provide are mocked at their natural

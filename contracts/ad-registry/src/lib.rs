@@ -1,4 +1,4 @@
-//! PulsarTrack - Ad Content Registry (Soroban)
+//! contistell-pulsartrack - Ad Content Registry (Soroban)
 //! Manages ad creative assets, validation, and performance tracking on Stellar.
 
 #![no_std]

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# PulsarTrack - Contract Initialization Script
+# contistell-pulsartrack - Contract Initialization Script
 # Runs after deploy.sh to initialize all contracts with admin and config
 
 NETWORK="${STELLAR_NETWORK:-testnet}"
@@ -67,7 +67,7 @@ if [ -z "$TOKEN_ADDRESS" ]; then
 fi
 
 echo "=============================================="
-echo "  PulsarTrack - Contract Initialization"
+echo "  contistell-pulsartrack - Contract Initialization"
 echo "  Network: $NETWORK"
 echo "  Deployment: $DEPLOY_FILE"
 echo "  Token: $TOKEN_ADDRESS"
